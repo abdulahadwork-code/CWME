@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Modern blue to purple gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    
+    <!-- Soft drop shadow for depth -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  
+  <!-- Rounded Square App Background -->
+  <rect x="32" y="32" width="448" height="448" rx="100" fill="url(#bg-grad)" filter="url(#shadow)"/>
+  
+  <!-- Main Chat Bubble -->
+  <path d="M368 256c0 61.8-50.2 112-112 112h-64l-56 56v-56c-30.9 0-56-25.1-56-56V192c0-61.8 50.2-112 112-112h96c61.8 0 112 50.2 112 112v64z" fill="#FFFFFF"/>
+  
+  <!-- AI Node 1 -->
+  <circle cx="200" cy="232" r="28" fill="#8B5CF6"/>
+  
+  <!-- AI Node 2 -->
+  <circle cx="296" cy="232" r="28" fill="#3B82F6"/>
+  
+  <!-- Connection Bridge -->
+  <path d="M228 232h40" stroke="#E2E8F0" stroke-width="12" stroke-linecap="round"/>
+</svg>

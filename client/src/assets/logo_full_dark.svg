@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 160" width="100%" height="100%">
+  <defs>
+    <linearGradient id="icon-grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  
+  <g transform="translate(10, 20) scale(0.24)">
+    <rect x="32" y="32" width="448" height="448" rx="100" fill="url(#icon-grad-light)"/>
+    <path d="M368 256c0 61.8-50.2 112-112 112h-64l-56 56v-56c-30.9 0-56-25.1-56-56V192c0-61.8 50.2-112 112-112h96c61.8 0 112 50.2 112 112v64z" fill="#FFFFFF"/>
+    <circle cx="200" cy="232" r="28" fill="#8B5CF6"/>
+    <circle cx="296" cy="232" r="28" fill="#3B82F6"/>
+    <path d="M228 232h40" stroke="#E2E8F0" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  
+  <text x="150" y="80" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="800" fill="#111827" letter-spacing="-1">Chat With Me</text>
+  <text x="152" y="125" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="600" fill="#8B5CF6" letter-spacing="0.5">Intelligent AI Assistant</text>
+</svg>
